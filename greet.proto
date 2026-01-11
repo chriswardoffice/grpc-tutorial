@@ -1,0 +1,53 @@
+syntax = "proto3";
+
+package demo;
+
+// The demo service definition (combines Greeter and Calculator).
+service Demo {
+  // Greeter method
+  rpc SayHello (HelloRequest) returns (HelloReply) {}
+  rpc Add (CalcRequest) returns (CalcReply) {}
+  rpc Subtract (CalcRequest) returns (CalcReply) {}
+  rpc Multiply (CalcRequest) returns (CalcReply) {}
+  rpc Divide (CalcRequest) returns (CalcReply) {}
+  rpc GeneratePrimes (PrimesRequest) returns (stream PrimesReply) {}
+  rpc EchoMathStream (stream MathStreamRequest) returns (stream MathStreamReply) {}
+  
+}
+
+// Shared request for calculator (two numbers).
+message CalcRequest {
+  double num1 = 1;
+  double num2 = 2;
+}
+
+// Shared reply for calculator (result).
+message CalcReply {
+  double result = 1;
+}
+
+// Greeter messages.
+message HelloRequest {
+  string name = 1;
+}
+
+message HelloReply {
+  string message = 1;
+}
+
+// Streaming messages.
+message PrimesRequest {
+  int32 max_number = 1;
+}
+
+message PrimesReply {
+  int32 prime = 1;
+}
+
+message MathStreamRequest {
+  double number = 1;
+}
+
+message MathStreamReply {
+  double squared = 1;
+}

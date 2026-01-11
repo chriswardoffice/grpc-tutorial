@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta charset="UTF-8">
+    <title>gRPC Django Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h1 { color: #333; }
+        pre { background: #f4f4f4; padding: 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>gRPC Results</h1>
+    <p><strong>Greeting:</strong> {{ greeting }}</p>
+    <p><strong>Add (10 + 5):</strong> {{ add }}</p>
+    <p><strong>Subtract (10 - 5):</strong> {{ subtract }}</p>
+    <p><strong>Multiply (10 * 5):</strong> {{ multiply }}</p>
+    <p><strong>Divide (10 / 5):</strong> {{ divide }}</p>
+    <p><strong>Primes up to 30:</strong></p>
+    <pre>{{ primes }}</pre>
+</body>
+</html>
